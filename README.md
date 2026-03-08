@@ -2,7 +2,7 @@
 
 <p>I'm a Computer Science student specializing in Software Engineering at the Cambodia Academy of Digital Technology (CADT). I build cool mobile and web applications. Based in Phnom Penh, Cambodia 🇰🇭</p>
 
-<div style="padding-bottom: 1px; display: flex; justify-content: space-around; align-items: flex-start; margin-bottom: 15px">
+<!-- <div style="padding-bottom: 1px; display: flex; justify-content: space-around; align-items: flex-start; margin-bottom: 15px">
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=nithkidd&theme=gotham&hide_border=true&background=00000000" alt="GitHub Streak"/>
 </div>
 
@@ -12,7 +12,7 @@
 </a>
 <a href="https://www.linkedin.com/in/sophanith-kosal-548b05333/" target="_blank">
 <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" style="padding-bottom: 1px;border-bottom: 3px green solid" />
-</a>
+</a> -->
 
 ## Main Languages
 
